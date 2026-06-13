@@ -1,0 +1,9 @@
+My thoughts on static vs interactive plots
+
+Static plots (like the ones from Matplotlib) are quick to make and good for reports or printing. But you can't click on them or zoom in. Interactive plots (like Plotly) let you hover over points, zoom, and see extra info. That helps a lot when you want to explore the data yourself.
+
+Why dashboards are useful for real-time data:
+A dashboard puts several charts in one place. You can add filters like dropdowns or sliders so anyone can play with the data. It updates when new data comes in. This makes it easy to find trends and share findings with people who don't write code.
+
+How interactive tools like Plotly help at work:
+When you present data to a team, instead of just showing a static chart, you can let them click around. They can explore what interests them. It makes meetings more engaging and people understand better.
